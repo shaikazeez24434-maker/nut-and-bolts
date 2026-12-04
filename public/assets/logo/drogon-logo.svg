@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="DROGON logo">
+  <defs>
+    <linearGradient id="dg-silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F6F8"/>
+      <stop offset="0.45" stop-color="#9AA1AB"/>
+      <stop offset="1" stop-color="#5C626B"/>
+    </linearGradient>
+    <linearGradient id="dg-fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB366"/>
+      <stop offset="0.5" stop-color="#FF6A13"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </linearGradient>
+  </defs>
+  <!-- hex nut body -->
+  <polygon points="100,8 180,54 180,146 100,192 20,146 20,54" fill="url(#dg-silver)"/>
+  <polygon points="100,26 164,63 164,137 100,174 36,137 36,63" fill="#0B0B0C"/>
+  <!-- rivets on the hex corners -->
+  <g fill="#9AA1AB">
+    <circle cx="100" cy="30" r="3"/><circle cx="160" cy="65" r="3"/><circle cx="160" cy="135" r="3"/>
+    <circle cx="100" cy="170" r="3"/><circle cx="40" cy="135" r="3"/><circle cx="40" cy="65" r="3"/>
+  </g>
+  <!-- dragon wings -->
+  <g fill="url(#dg-fire)">
+    <path d="M100 108 C88 88 66 70 46 62 C58 78 62 90 64 100 C56 100 50 104 46 110 C60 116 74 124 84 138 Z"/>
+    <g transform="translate(200 0) scale(-1 1)">
+      <path d="M100 108 C88 88 66 70 46 62 C58 78 62 90 64 100 C56 100 50 104 46 110 C60 116 74 124 84 138 Z"/>
+    </g>
+  </g>
+  <!-- bolt through the centre -->
+  <polygon points="104,60 86,108 100,108 91,150 118,96 103,96 113,60" fill="url(#dg-silver)" stroke="#0B0B0C" stroke-width="2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="ab-bg" cx="0.3" cy="0.3" r="0.9"><stop offset="0" stop-color="#2B2E33"/><stop offset="1" stop-color="#0B0B0C"/></radialGradient>
+    <linearGradient id="ab-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9ECF0"/><stop offset="0.5" stop-color="#8E959F"/><stop offset="1" stop-color="#40454D"/></linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#ab-bg)"/>
+  <g fill="none" stroke="#C9CED6" stroke-opacity="0.12" stroke-width="2">
+    <polygon points="450,80 560,143 560,270 450,333 340,270 340,143"/>
+    <polygon points="650,300 760,363 760,490 650,553 540,490 540,363"/>
+    <polygon points="250,380 340,432 340,536 250,588 160,536 160,432"/>
+  </g>
+  <g fill="url(#ab-m)">
+    <polygon points="450,160 500,190 500,250 450,280 400,250 400,190"/>
+    <polygon points="650,380 700,410 700,470 650,500 600,470 600,410"/>
+    <polygon points="250,440 290,463 290,509 250,532 210,509 210,463"/>
+  </g>
+  <g fill="#0B0B0C"><circle cx="450" cy="220" r="22"/><circle cx="650" cy="440" r="18"/><circle cx="250" cy="486" r="16"/></g>
+  <rect y="600" width="900" height="100" fill="#070707" opacity="0.6"/>
+</svg>

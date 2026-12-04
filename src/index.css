@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/* ---------- Brand tokens ---------- */
+@theme {
+  --color-ink: #0b0b0c;
+  --color-charcoal: #1c1e21;
+  --color-steel: #2a2d32;
+  --color-silver: #c9ced6;
+  --color-fire: #ff6a13;
+  --color-fire-deep: #c2410c;
+
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  @apply bg-ink text-silver font-sans antialiased;
+}
+
+::selection {
+  background: var(--color-fire);
+  color: var(--color-ink);
+}
+
+/* ---------- Reusable visual helpers ---------- */
+
+/* Frosted glass surface */
+.glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Brushed-metal text for headlines */
+.metal-text {
+  background: linear-gradient(180deg, #ffffff 0%, #c9ced6 45%, #7d848e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Thin hairline divider with fire accent */
+.hairline {
+  height: 1px;
+  background: linear-gradient(90deg, var(--color-fire), rgba(201, 206, 214, 0.25) 40%, transparent);
+}
+
+/* Scroll-reveal animation (driven by the <Reveal> component) */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Focus ring that matches the brand */
+:focus-visible {
+  outline: 2px solid var(--color-fire);
+  outline-offset: 3px;
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-float-slow {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); }
+  100% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); }
+}
+.animate-pulse-ring {
+  animation: pulse-ring 2.2s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .animate-float-slow, .animate-pulse-ring { animation: none; }
+}

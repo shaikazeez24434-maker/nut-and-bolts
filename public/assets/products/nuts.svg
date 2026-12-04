@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.75"><stop offset="0" stop-color="#2A2D32"/><stop offset="1" stop-color="#0B0B0C"/></radialGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9ECF0"/><stop offset="0.5" stop-color="#8E959F"/><stop offset="1" stop-color="#40454D"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="120" r="180" fill="#FF6A13" opacity="0.08"/>
+  <ellipse cx="400" cy="470" rx="250" ry="26" fill="#000" opacity="0.45"/>
+  <polygon points="570,300 485,447 315,447 230,300 315,153 485,153" transform="translate(0 -40)" fill="url(#m)"/>
+  <polygon points="570,300 485,447 400,300" transform="translate(0 -40)" fill="#FFFFFF" opacity="0.12"/>
+  <circle cx="400" cy="260" r="62" fill="#0B0B0C"/>
+  <circle cx="400" cy="260" r="62" fill="none" stroke="#C9CED6" stroke-width="3" opacity="0.5"/>
+  <polygon points="700,430 660,500 580,500 540,430 580,360 660,360" transform="translate(-20 -30) scale(0.55) translate(330 180)" fill="url(#m)" opacity="0.9"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.75"><stop offset="0" stop-color="#2A2D32"/><stop offset="1" stop-color="#0B0B0C"/></radialGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5C626B"/><stop offset="0.4" stop-color="#F4F6F8"/><stop offset="1" stop-color="#5C626B"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="120" r="180" fill="#FF6A13" opacity="0.08"/>
+  <ellipse cx="400" cy="520" rx="300" ry="20" fill="#000" opacity="0.45"/>
+  <g id="screw-a">
+    <rect x="200" y="200" width="140" height="110" rx="10" fill="url(#m)"/>
+    <ellipse cx="270" cy="200" rx="70" ry="18" fill="#D9DEE5"/>
+    <polygon points="256,200 270,192 284,200 270,208" fill="#0B0B0C"/>
+    <rect x="252" y="310" width="36" height="180" fill="url(#m)"/>
+    <g stroke="#2A2D32" stroke-width="3" opacity="0.6">
+      <line x1="252" y1="330" x2="288" y2="340"/><line x1="252" y1="360" x2="288" y2="370"/>
+      <line x1="252" y1="390" x2="288" y2="400"/><line x1="252" y1="420" x2="288" y2="430"/>
+      <line x1="252" y1="450" x2="288" y2="460"/>
+    </g>
+  </g>
+  <g>
+    <rect x="460" y="200" width="140" height="110" rx="10" fill="url(#m)"/>
+    <ellipse cx="530" cy="200" rx="70" ry="18" fill="#D9DEE5"/>
+    <polygon points="516,200 530,192 544,200 530,208" fill="#0B0B0C"/>
+    <rect x="512" y="310" width="36" height="180" fill="url(#m)"/>
+    <g stroke="#2A2D32" stroke-width="3" opacity="0.6">
+      <line x1="512" y1="330" x2="548" y2="340"/><line x1="512" y1="360" x2="548" y2="370"/>
+      <line x1="512" y1="390" x2="548" y2="400"/><line x1="512" y1="420" x2="548" y2="430"/>
+      <line x1="512" y1="450" x2="548" y2="460"/>
+    </g>
+  </g>
+</svg>

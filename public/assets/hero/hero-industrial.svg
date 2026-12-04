@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="hb-bg" cx="0.7" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#2B2E33"/>
+      <stop offset="1" stop-color="#070707"/>
+    </radialGradient>
+    <linearGradient id="hb-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B0B0C" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0B0B0C" stop-opacity="1"/>
+    </linearGradient>
+    <pattern id="hb-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 H0 V80" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#hb-bg)"/>
+  <rect width="1600" height="900" fill="url(#hb-grid)"/>
+  <!-- large steel hexagons -->
+  <polygon points="1630,450 1440,779 1060,779 870,450 1060,121 1440,121" fill="none" stroke="#C9CED6" stroke-opacity="0.09" stroke-width="2"/>
+  <polygon points="1520,450 1410,641 1190,641 1080,450 1190,259 1410,259" fill="none" stroke="#FF6A13" stroke-opacity="0.28" stroke-width="2"/>
+  <polygon points="1300,450 1260,520 1180,520 1140,450 1180,380 1260,380" fill="#C9CED6" fill-opacity="0.04"/>
+  <!-- faint dragon wing watermark -->
+  <g transform="translate(1250 430) scale(4.6) translate(-100 -100)" fill="#C9CED6" fill-opacity="0.05">
+    <path d="M100 108 C88 88 66 70 46 62 C58 78 62 90 64 100 C56 100 50 104 46 110 C60 116 74 124 84 138 Z"/>
+    <g transform="translate(200 0) scale(-1 1)">
+      <path d="M100 108 C88 88 66 70 46 62 C58 78 62 90 64 100 C56 100 50 104 46 110 C60 116 74 124 84 138 Z"/>
+    </g>
+  </g>
+  <!-- ember sparks -->
+  <g fill="#FF6A13">
+    <circle cx="980" cy="260" r="3" opacity="0.8"/>
+    <circle cx="1120" cy="180" r="2" opacity="0.6"/>
+    <circle cx="1400" cy="600" r="3" opacity="0.7"/>
+    <circle cx="1520" cy="520" r="2" opacity="0.5"/>
+    <circle cx="860" cy="620" r="2" opacity="0.5"/>
+    <circle cx="1240" cy="700" r="2.5" opacity="0.6"/>
+  </g>
+  <rect y="520" width="1600" height="380" fill="url(#hb-fade)"/>
+</svg>

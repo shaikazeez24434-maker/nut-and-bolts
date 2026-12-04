@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.75"><stop offset="0" stop-color="#2A2D32"/><stop offset="1" stop-color="#0B0B0C"/></radialGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9ECF0"/><stop offset="0.5" stop-color="#8E959F"/><stop offset="1" stop-color="#40454D"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="640" cy="120" r="180" fill="#FF6A13" opacity="0.08"/>
+  <ellipse cx="400" cy="480" rx="300" ry="24" fill="#000" opacity="0.45"/>
+  <!-- hex standoff -->
+  <polygon points="190,340 240,312 290,340 290,400 240,428 190,400" fill="url(#m)"/>
+  <polygon points="190,340 240,312 290,340 240,368" fill="#FFFFFF" opacity="0.15"/>
+  <!-- rivet nut -->
+  <rect x="350" y="330" width="70" height="110" rx="6" fill="url(#m)"/>
+  <ellipse cx="385" cy="330" rx="55" ry="14" fill="#D9DEE5"/>
+  <ellipse cx="385" cy="330" rx="26" ry="7" fill="#0B0B0C"/>
+  <!-- L-shaped anchor -->
+  <path d="M520 220 H600 V420 H560 V260 H520 Z" fill="url(#m)"/>
+  <rect x="580" y="410" width="90" height="30" rx="6" fill="url(#m)"/>
+  <!-- washer -->
+  <ellipse cx="680" cy="420" rx="60" ry="20" fill="url(#m)"/>
+  <ellipse cx="680" cy="418" rx="24" ry="8" fill="#0B0B0C"/>
+</svg>
